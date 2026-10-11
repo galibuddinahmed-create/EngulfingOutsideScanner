@@ -1,5 +1,7 @@
 # EngulfingOutsideScanner (MT5)
 
+> **Archived on 2026-10-11. Moved to the `mt5-indicators` repo** (`EngulfingOutsideScanner.mq5`, guide in `docs/EngulfingOutsideScanner.md`). The 2.70 code here lacks the 2.71 alert fixes. Install from `mt5-indicators` with its `deploy.ps1`, not with `install.ps1` here.
+
 An MT5 indicator that you attach to **one chart**. It scans **every symbol in Market Watch** on **H2, H3, H4, H6, H8, H12, D1 and W1** for **bullish and bearish engulfing** candles and **outside bars**, then lists what it finds in a scrollable panel on that chart.
 
 - Source: [`EngulfingOutsideScanner.mq5`](EngulfingOutsideScanner.mq5)

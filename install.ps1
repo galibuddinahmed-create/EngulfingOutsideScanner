@@ -8,6 +8,7 @@
 # into .\compiled so the repo always holds the latest build.
 
 $ErrorActionPreference = "Stop"
+throw "This repo is archived. EngulfingOutsideScanner moved to the mt5-indicators repo; install it with that repo's deploy.ps1. Running this would put the old 2.70 back."
 $name     = "EngulfingOutsideScanner"
 $source   = Join-Path $PSScriptRoot "$name.mq5"
 $compiled = Join-Path $PSScriptRoot "compiled"
